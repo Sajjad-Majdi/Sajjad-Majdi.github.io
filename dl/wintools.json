@@ -1,13 +1,15 @@
 {
   "fm": {
-    "version": "0.2.12",
-    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-0.2.12-setup.exe",
-    "size": 3844876,
+    "version": "0.2.18",
+    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-0.2.18-setup.exe",
+    "size": 3952274,
     "notes": [
-      "Libraries: videos, music and pictures from the whole PC",
-      "Reorder the sidebar by drag and drop",
-      "Settings in five categories",
-      "Caption buttons light up from inside the window"
+      "Libraries can look only in the folders you choose (up to 15), and *.* means every file type",
+      "Add to library and Exclude from library in the folder menu",
+      "24 icons for libraries; a library settings button inside each library",
+      "Videos, Music and Pictures can be turned off instead of removed",
+      "The text cursor shows over every text box",
+      "TypeScript .ts files no longer show up as videos"
     ]
   },
   "tm": {
