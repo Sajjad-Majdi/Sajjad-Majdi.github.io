@@ -1,12 +1,11 @@
 {
   "fm": {
-    "version": "0.2.19",
-    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-0.2.19-setup.exe",
-    "size": 3971783,
+    "version": "2.2.0",
+    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-2.2.0-setup.exe",
+    "size": 3986969,
     "notes": [
-      "Empty Recycle Bin button right on the sidebar's Recycle Bin row",
-      "Libraries can show folders or only files",
-      "File view on shelves: one titled shelf per folder, sorted by name; click a shelf title to fold it"
+      "Search finds a folder you ticked in Settings > Search even when its drive is unticked",
+      "When Windows re-creates a drive's change journal (after a crash), Everything's index is rebuilt once so search stays right"
     ]
   },
   "tm": {
