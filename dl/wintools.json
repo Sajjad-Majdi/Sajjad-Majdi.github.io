@@ -1,15 +1,12 @@
 {
   "fm": {
-    "version": "0.2.18",
-    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-0.2.18-setup.exe",
-    "size": 3952274,
+    "version": "0.2.19",
+    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-0.2.19-setup.exe",
+    "size": 3971783,
     "notes": [
-      "Libraries can look only in the folders you choose (up to 15), and *.* means every file type",
-      "Add to library and Exclude from library in the folder menu",
-      "24 icons for libraries; a library settings button inside each library",
-      "Videos, Music and Pictures can be turned off instead of removed",
-      "The text cursor shows over every text box",
-      "TypeScript .ts files no longer show up as videos"
+      "Empty Recycle Bin button right on the sidebar's Recycle Bin row",
+      "Libraries can show folders or only files",
+      "File view on shelves: one titled shelf per folder, sorted by name; click a shelf title to fold it"
     ]
   },
   "tm": {
