@@ -2,10 +2,11 @@
   "fm": {
     "version": "2.2.0",
     "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-2.2.0-setup.exe",
-    "size": 3986969,
+    "size": 3981540,
     "notes": [
       "Search finds a folder you ticked in Settings > Search even when its drive is unticked",
-      "When Windows re-creates a drive's change journal (after a crash), Everything's index is rebuilt once so search stays right"
+      "When Windows re-creates a drive's change journal (after a crash), Everything's index is rebuilt once so search stays right",
+      "AI Review says in a few words what each file is, and remembers its answers: next time only new files are reviewed"
     ]
   },
   "tm": {
