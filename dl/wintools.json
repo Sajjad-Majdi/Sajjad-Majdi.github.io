@@ -1,12 +1,15 @@
 {
   "fm": {
-    "version": "2.2.0",
-    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-2.2.0-setup.exe",
-    "size": 3981540,
+    "version": "2.3.0",
+    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-2.3.0-setup.exe",
+    "size": 4057770,
     "notes": [
-      "Search finds a folder you ticked in Settings > Search even when its drive is unticked",
-      "When Windows re-creates a drive's change journal (after a crash), Everything's index is rebuilt once so search stays right",
-      "AI Review says in a few words what each file is, and remembers its answers: next time only new files are reviewed"
+      "A floating sidebar: groups fold and open smoothly, and it slides into the icon rail and back",
+      "BitLocker in the drive menu (turn on, unlock, lock, manage) and a padlock on BitLocker drives",
+      "Recycle Bin page: Empty Recycle Bin and Restore in the command bar",
+      "Zip and extract from any view; Create shortcut and Add to Start menu",
+      "Libraries you make can be turned off; copy into protected folders after the administrator prompt",
+      "The setup never offers to restart the PC"
     ]
   },
   "tm": {
