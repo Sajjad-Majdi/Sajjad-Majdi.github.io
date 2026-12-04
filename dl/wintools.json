@@ -20,5 +20,14 @@
       "Built-in updates",
       "Settings shows the version and has Check for updates"
     ]
+  },
+  "es": {
+    "version": "0.2.3",
+    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/EverythingSearch-0.2.3-setup.exe",
+    "size": 3324336,
+    "notes": [
+      "Built-in updates from the calendar's settings panel",
+      "Calendar occasions by kind: Islamic, Islamic Republic, Iranian, Gregorian"
+    ]
   }
 }
