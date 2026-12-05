@@ -1,15 +1,14 @@
 {
   "fm": {
-    "version": "2.3.0",
-    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-2.3.0-setup.exe",
-    "size": 4057770,
+    "version": "2.4.0",
+    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-2.4.0-setup.exe",
+    "size": 5478137,
     "notes": [
-      "A floating sidebar: groups fold and open smoothly, and it slides into the icon rail and back",
-      "BitLocker in the drive menu (turn on, unlock, lock, manage) and a padlock on BitLocker drives",
-      "Recycle Bin page: Empty Recycle Bin and Restore in the command bar",
-      "Zip and extract from any view; Create shortcut and Add to Start menu",
-      "Libraries you make can be turned off; copy into protected folders after the administrator prompt",
-      "The setup never offers to restart the PC"
+      "Its own archive engine: open, browse and extract RAR, 7z, ZIP, TAR, ISO, CAB and more, with passwords and multi-part sets",
+      "Compress... box: ZIP or 7z, level and password; Compress to RAR... when WinRAR is installed",
+      "Recent: files opened here show up at once; choose how many (4 to 16) and which kinds",
+      "Open file location in the menu of search results and libraries",
+      "Settings: Sidebar and This PC switches side by side in one card"
     ]
   },
   "tm": {
