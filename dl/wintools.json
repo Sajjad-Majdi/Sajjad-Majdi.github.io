@@ -1,14 +1,13 @@
 {
   "fm": {
-    "version": "2.4.0",
-    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-2.4.0-setup.exe",
-    "size": 5478137,
+    "version": "2.5.0",
+    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-2.5.0-setup.exe",
+    "size": 5501543,
     "notes": [
-      "Its own archive engine: open, browse and extract RAR, 7z, ZIP, TAR, ISO, CAB and more, with passwords and multi-part sets",
-      "Compress... box: ZIP or 7z, level and password; Compress to RAR... when WinRAR is installed",
-      "Recent: files opened here show up at once; choose how many (4 to 16) and which kinds",
-      "Open file location in the menu of search results and libraries",
-      "Settings: Sidebar and This PC switches side by side in one card"
+      "Sidebar: This PC is a group with the drives under it",
+      "A group's title (This PC, Libraries, Pinned, Recent) opens it; only its arrow folds the group",
+      "This PC: Libraries, Recent, Frequent and Pinned in one segmented button",
+      "Frequent lists the folders you open most"
     ]
   },
   "tm": {
