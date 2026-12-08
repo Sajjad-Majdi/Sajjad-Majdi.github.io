@@ -1,13 +1,12 @@
 {
   "fm": {
-    "version": "2.5.0",
-    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-2.5.0-setup.exe",
-    "size": 5501543,
+    "version": "2.5.1",
+    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-2.5.1-setup.exe",
+    "size": 5500705,
     "notes": [
-      "Sidebar: This PC is a group with the drives under it",
-      "A group's title (This PC, Libraries, Pinned, Recent) opens it; only its arrow folds the group",
-      "This PC: Libraries, Recent, Frequent and Pinned in one segmented button",
-      "Frequent lists the folders you open most"
+      "This PC: flat tabs like Windows File Explorer, a line under the chosen one",
+      "A sidebar group's title opens its own page in its own tab",
+      "Frequent can be a sidebar group too (Settings > Sections)"
     ]
   },
   "tm": {
