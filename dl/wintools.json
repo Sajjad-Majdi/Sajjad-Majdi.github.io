@@ -26,5 +26,30 @@
       "Built-in updates from the calendar's settings panel",
       "Calendar occasions by kind: Islamic, Islamic Republic, Iranian, Gregorian"
     ]
+  },
+  "vp": {
+    "version": "1.0.0",
+    "build": 2026121209,
+    "notes": [
+      "Films open faster",
+      "Smoother playlist drawer",
+      "Update button beside the pin"
+    ],
+    "small": {
+      "urls": [
+        "https://sajjad-majdi.ource--ode.workers.dev/dl/RustVideoPlayer-1.0.0-update.exe",
+        "https://github.com/Sajjad-Majdi/rust-video-player/releases/download/v1.0.0/RustVideoPlayer-1.0.0-update.exe"
+      ],
+      "size": 646246,
+      "sha256": "249e51df60f9d858176ab2ba7cfafced7b5070620091e0d37ef07b578871d83d",
+      "engine": "0cdea144d82472c0fa7b74e6184d30cbea123d2bcad9f4f8dec9bded4fccb62a"
+    },
+    "full": {
+      "urls": [
+        "https://github.com/Sajjad-Majdi/rust-video-player/releases/download/v1.0.0/RustVideoPlayer-1.0.0-setup.exe"
+      ],
+      "size": 34793469,
+      "sha256": "560109e7d119f211845395551610926846f6e9104ad6033dad425da5b63eae60"
+    }
   }
 }
