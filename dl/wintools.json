@@ -26,30 +26,32 @@
     ]
   },
   "vp": {
-    "version": "1.1.0",
-    "build": 2026121302,
+    "version": "1.2.0",
+    "build": 2026121305,
     "notes": [
-      "Find subtitles online",
-      "Automatic subtitle timing",
-      "Choose the look of subtitles",
-      "Choose how the picture fits the window",
-      "Play sound from another file"
+      "Renamed to RPlayer with subtitle file associations",
+      "Smooth picture size switching and ambient blurred bars",
+      "Exact single-click seeking and 200% volume boost",
+      "Fullscreen top-edge drag to restore window",
+      "Lightweight installer with one-time engine download",
+      "Improved subtitle auto-sync and reliability"
     ],
     "small": {
       "urls": [
-        "https://sajjad-majdi.ource--ode.workers.dev/dl/RustVideoPlayer-1.1.0-update.exe",
-        "https://github.com/Sajjad-Majdi/rust-video-player/releases/download/v1.1.0/RustVideoPlayer-1.1.0-update.exe"
+        "https://sajjad-majdi.ource--ode.workers.dev/dl/RPlayer-1.2.0-setup.exe",
+        "https://github.com/Sajjad-Majdi/rust-video-player/releases/download/v1.2.0/RPlayer-1.2.0-setup.exe"
       ],
-      "size": 673376,
-      "sha256": "bb0cc536de22fff83c4d9fdc59fbed21f17c9c0a798ac1f177c2fc4f554b3049",
+      "size": 759296,
+      "sha256": "04f584e6e90df97adc51ac25e200c8723d1d61d4db39a560824a0112f3b2e31c",
       "engine": "0cdea144d82472c0fa7b74e6184d30cbea123d2bcad9f4f8dec9bded4fccb62a"
     },
     "full": {
       "urls": [
-        "https://github.com/Sajjad-Majdi/rust-video-player/releases/download/v1.0.0/RustVideoPlayer-1.0.0-setup.exe"
+        "https://sajjad-majdi.ource--ode.workers.dev/dl/RPlayer-1.2.0-setup.exe",
+        "https://github.com/Sajjad-Majdi/rust-video-player/releases/download/v1.2.0/RPlayer-1.2.0-setup.exe"
       ],
-      "size": 34793469,
-      "sha256": "560109e7d119f211845395551610926846f6e9104ad6033dad425da5b63eae60"
+      "size": 759296,
+      "sha256": "04f584e6e90df97adc51ac25e200c8723d1d61d4db39a560824a0112f3b2e31c"
     }
   }
 }
