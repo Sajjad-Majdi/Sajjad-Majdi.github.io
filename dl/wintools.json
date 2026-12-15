@@ -26,32 +26,30 @@
     ]
   },
   "vp": {
-    "version": "1.2.0",
-    "build": 2026121305,
+    "version": "1.3.0",
+    "build": 2026121505,
     "notes": [
-      "Renamed to RPlayer with subtitle file associations",
-      "Smooth picture size switching and ambient blurred bars",
-      "Exact single-click seeking and 200% volume boost",
-      "Fullscreen top-edge drag to restore window",
-      "Lightweight installer with one-time engine download",
-      "Improved subtitle auto-sync and reliability"
+      "Music player with covers and lyrics",
+      "Smooth zoom by pinch or Ctrl+wheel",
+      "New picture size panel and speed slider",
+      "Each video keeps its size, speed, volume"
     ],
     "small": {
       "urls": [
-        "https://sajjad-majdi.ource--ode.workers.dev/dl/RPlayer-1.2.0-setup.exe",
-        "https://github.com/Sajjad-Majdi/rust-video-player/releases/download/v1.2.0/RPlayer-1.2.0-setup.exe"
+        "https://sajjad-majdi.ource--ode.workers.dev/dl/RPlayer-1.3.0-setup.exe",
+        "https://github.com/Sajjad-Majdi/rust-video-player/releases/download/v1.3.0/RPlayer-1.3.0-setup.exe"
       ],
-      "size": 759296,
-      "sha256": "04f584e6e90df97adc51ac25e200c8723d1d61d4db39a560824a0112f3b2e31c",
+      "size": 880808,
+      "sha256": "807673f355330c9ba7e0cf5711f68702cceb2eb792fe0bb601fd45bd97d35a9e",
       "engine": "0cdea144d82472c0fa7b74e6184d30cbea123d2bcad9f4f8dec9bded4fccb62a"
     },
     "full": {
       "urls": [
-        "https://sajjad-majdi.ource--ode.workers.dev/dl/RPlayer-1.2.0-setup.exe",
-        "https://github.com/Sajjad-Majdi/rust-video-player/releases/download/v1.2.0/RPlayer-1.2.0-setup.exe"
+        "https://sajjad-majdi.ource--ode.workers.dev/dl/RPlayer-1.3.0-setup.exe",
+        "https://github.com/Sajjad-Majdi/rust-video-player/releases/download/v1.3.0/RPlayer-1.3.0-setup.exe"
       ],
-      "size": 759296,
-      "sha256": "04f584e6e90df97adc51ac25e200c8723d1d61d4db39a560824a0112f3b2e31c"
+      "size": 880808,
+      "sha256": "807673f355330c9ba7e0cf5711f68702cceb2eb792fe0bb601fd45bd97d35a9e"
     }
   }
 }
