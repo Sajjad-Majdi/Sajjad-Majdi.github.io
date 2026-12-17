@@ -1,11 +1,12 @@
 {
   "fm": {
-    "version": "2.6.0",
-    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-2.6.0-setup.exe",
-    "size": 5560168,
+    "version": "2.7.0",
+    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-2.7.0-setup.exe",
+    "size": 5641723,
     "notes": [
-      "Phones connected by USB: browse, search and copy both ways",
-      "Shorter right-click menu: Compress, Pin and shortcuts are under More options"
+      "Columns: resize, move and add more (artist, album, length and others)",
+      "Libraries: own columns, Play all, Shuffle and Slideshow",
+      "Format drive, and faster copy and search on phones"
     ]
   },
   "tm": {
@@ -26,27 +27,28 @@
     ]
   },
   "vp": {
-    "version": "1.3.1",
-    "build": 2026121602,
+    "version": "1.3.2",
+    "build": 2026121705,
     "notes": [
-      "Minor UX improvements"
+      "Controls stay out of the way in music and on pause",
+      "Volume card in the taskbar preview"
     ],
     "small": {
       "urls": [
-        "https://sajjad-majdi.ource--ode.workers.dev/dl/RPlayer-1.3.1-setup.exe",
-        "https://github.com/Sajjad-Majdi/rust-video-player/releases/download/v1.3.1/RPlayer-1.3.1-setup.exe"
+        "https://sajjad-majdi.ource--ode.workers.dev/dl/RPlayer-1.3.2-setup.exe",
+        "https://github.com/Sajjad-Majdi/rust-video-player/releases/download/v1.3.2/RPlayer-1.3.2-setup.exe"
       ],
-      "size": 898274,
-      "sha256": "bd432626da056c09ae59bab065ffad6d1868c58dd48d4b01806648924fe99565",
+      "size": 903342,
+      "sha256": "e650202f08442248110eaa0c9e221f7fa4d11b5dce2a2664e232fcb3b8e6efbe",
       "engine": "0cdea144d82472c0fa7b74e6184d30cbea123d2bcad9f4f8dec9bded4fccb62a"
     },
     "full": {
       "urls": [
-        "https://sajjad-majdi.ource--ode.workers.dev/dl/RPlayer-1.3.1-setup.exe",
-        "https://github.com/Sajjad-Majdi/rust-video-player/releases/download/v1.3.1/RPlayer-1.3.1-setup.exe"
+        "https://sajjad-majdi.ource--ode.workers.dev/dl/RPlayer-1.3.2-setup.exe",
+        "https://github.com/Sajjad-Majdi/rust-video-player/releases/download/v1.3.2/RPlayer-1.3.2-setup.exe"
       ],
-      "size": 898274,
-      "sha256": "bd432626da056c09ae59bab065ffad6d1868c58dd48d4b01806648924fe99565"
+      "size": 903342,
+      "sha256": "e650202f08442248110eaa0c9e221f7fa4d11b5dce2a2664e232fcb3b8e6efbe"
     }
   }
 }
