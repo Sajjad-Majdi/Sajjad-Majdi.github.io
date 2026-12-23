@@ -50,5 +50,15 @@
       "size": 903342,
       "sha256": "e650202f08442248110eaa0c9e221f7fa4d11b5dce2a2664e232fcb3b8e6efbe"
     }
+  },
+  "rdm": {
+    "version": "1.0.0",
+    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RDM-Setup-1.0.0.exe",
+    "size": 1979359,
+    "sha256": "0fd8c3bec82292262c96f5917648c4c1bbe7486bbdb5a8137d3ed5303b707187",
+    "notes": [
+      "Average speed and time of finished downloads",
+      "Built-in updates"
+    ]
   }
 }
