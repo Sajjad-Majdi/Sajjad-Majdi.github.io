@@ -52,15 +52,14 @@
     }
   },
   "rdm": {
-    "version": "1.1.0",
-    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RDM-Setup-1.1.0.exe",
-    "size": 1988106,
-    "sha256": "096a609e9bec4a018d12c71ea49e7fc1043ab71856e1aca45d5915cc2fca56bc",
+    "version": "1.2.0",
+    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RDM-Setup-1.2.0.exe",
+    "size": 1995132,
+    "sha256": "ec67d711f4df15c464f357330b60ea73a33ca7947856de8f17259cbe798eeddd",
     "notes": [
-      "A note tells when a browser download is taken",
-      "One click by the clock opens RDM",
-      "Own folders by file type",
-      "The progress bar no longer stands still at the end"
+      "One button starts or stops a whole queue",
+      "The icon by the clock shows the progress and a tick at the end",
+      "The browser extension has the colour you pick in RDM"
     ]
   }
 }
