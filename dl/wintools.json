@@ -52,13 +52,15 @@
     }
   },
   "rdm": {
-    "version": "1.0.0",
-    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RDM-Setup-1.0.0.exe",
-    "size": 1979359,
-    "sha256": "0fd8c3bec82292262c96f5917648c4c1bbe7486bbdb5a8137d3ed5303b707187",
+    "version": "1.1.0",
+    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RDM-Setup-1.1.0.exe",
+    "size": 1988106,
+    "sha256": "096a609e9bec4a018d12c71ea49e7fc1043ab71856e1aca45d5915cc2fca56bc",
     "notes": [
-      "Average speed and time of finished downloads",
-      "Built-in updates"
+      "A note tells when a browser download is taken",
+      "One click by the clock opens RDM",
+      "Own folders by file type",
+      "The progress bar no longer stands still at the end"
     ]
   }
 }
