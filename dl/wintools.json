@@ -21,7 +21,7 @@
   "es": {
     "version": "0.2.4",
     "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/EverythingSearch-0.2.4-setup.exe",
-    "size": 3304970,
+    "size": 3305040,
     "notes": [
       "New icon"
     ]
@@ -54,8 +54,8 @@
   "rdm": {
     "version": "1.2.0",
     "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RDM-Setup-1.2.0.exe",
-    "size": 1995132,
-    "sha256": "ec67d711f4df15c464f357330b60ea73a33ca7947856de8f17259cbe798eeddd",
+    "size": 1995394,
+    "sha256": "8d5418932f0707df67280381cb43f93aa6f62bfa37299e011576b71b4f66ba7c",
     "notes": [
       "One button starts or stops a whole queue",
       "The icon by the clock shows the progress and a tick at the end",
