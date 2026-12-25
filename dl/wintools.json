@@ -2,64 +2,75 @@
   "fm": {
     "version": "2.7.0",
     "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustFileExplorer-2.7.0-setup.exe",
-    "size": 5641723,
+    "size": 5615307,
     "notes": [
-      "Columns: resize, move and add more (artist, album, length and others)",
-      "Libraries: own columns, Play all, Shuffle and Slideshow",
-      "Format drive, and faster copy and search on phones"
-    ]
+      "Updates are signed now",
+      "Extracted files keep the internet warning",
+      "Settings, log and key files are never sent to AI"
+    ],
+    "sha256": "abda3585c38558e2342d8afba5fddf5d82e37d84005819c03c4af47d047f8351",
+    "sig": "7Pk54c/U7wjYxgo8FgimsDihwaCmQGaaYF0sdG4iBZSwahABQwfVlr4LeyB0W6Avg33FrbfQOE4UvWgumCfB3w=="
   },
   "tm": {
-    "version": "0.2.10",
-    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustTaskManager-0.2.10-setup.exe",
-    "size": 1103309,
+    "version": "0.2.12",
+    "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RustTaskManager-0.2.12-setup.exe",
+    "size": 1108228,
     "notes": [
-      "Built-in updates",
-      "Settings shows the version and has Check for updates"
-    ]
+      "Updates are signed now",
+      "Set as default uses a protected copy of the app",
+      "Safer setup"
+    ],
+    "sha256": "35e485df0755d0898e30f08dc899d2328cf340d86cb1973ce36f8e5063c0afa9",
+    "sig": "tMZSpGcSEQr6eMc6WKCcpg/JpHaRLQ+qQQQCY/yt0aYJOp+Idb1J0yubLRZNeIP6567adcjfJkB0L5lGNlHrlA=="
   },
   "es": {
     "version": "0.2.4",
     "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/EverythingSearch-0.2.4-setup.exe",
-    "size": 3305040,
+    "size": 3309770,
     "notes": [
-      "New icon"
-    ]
+      "Updates are signed now",
+      "A failed update tells you why",
+      "Safer setup"
+    ],
+    "sha256": "14a89425b0910f811cfeba5f64aa7277eb4489a15e046af0cb364e7864285d7d",
+    "sig": "XG4oCgb+duHlBn5QNpX8uHu6BJs/Iit8doH27EYmqqAw8r89u8pXNcYY6U7v6/g7HUo7cMHoPvSfnDx2nSEU4g=="
   },
   "vp": {
     "version": "1.3.2",
-    "build": 2026121705,
+    "build": 2026122502,
     "notes": [
-      "Controls stay out of the way in music and on pause",
-      "Volume card in the taskbar preview"
+      "Updates are signed now",
+      "Safer playlists and video engine"
     ],
     "small": {
       "urls": [
         "https://sajjad-majdi.ource--ode.workers.dev/dl/RPlayer-1.3.2-setup.exe",
         "https://github.com/Sajjad-Majdi/rust-video-player/releases/download/v1.3.2/RPlayer-1.3.2-setup.exe"
       ],
-      "size": 903342,
-      "sha256": "e650202f08442248110eaa0c9e221f7fa4d11b5dce2a2664e232fcb3b8e6efbe",
-      "engine": "0cdea144d82472c0fa7b74e6184d30cbea123d2bcad9f4f8dec9bded4fccb62a"
+      "size": 908174,
+      "sha256": "978b3ada81c9fe8b67f960cc7169cb1ceeec7f2e5dca257703648198c257b0e2",
+      "engine": "0cdea144d82472c0fa7b74e6184d30cbea123d2bcad9f4f8dec9bded4fccb62a",
+      "sig": "pPp6ymJ1KPImn2anmkmBZ0maM+YnQ6oISAjmmywzNCs+TiVvrWG+HqC6/OAxmw6UG9PScEwFULOzd3LKA22P2Q=="
     },
     "full": {
       "urls": [
         "https://sajjad-majdi.ource--ode.workers.dev/dl/RPlayer-1.3.2-setup.exe",
         "https://github.com/Sajjad-Majdi/rust-video-player/releases/download/v1.3.2/RPlayer-1.3.2-setup.exe"
       ],
-      "size": 903342,
-      "sha256": "e650202f08442248110eaa0c9e221f7fa4d11b5dce2a2664e232fcb3b8e6efbe"
+      "size": 908174,
+      "sha256": "978b3ada81c9fe8b67f960cc7169cb1ceeec7f2e5dca257703648198c257b0e2",
+      "sig": "3eP1MprHCUWsccVRvppT+JaYXgt78HY53GcClc36Y+hxQhke8jW5mU5zonoUEmO+KtT2fd/kZixSANmhmfPWrg=="
     }
   },
   "rdm": {
     "version": "1.2.0",
     "url": "https://sajjad-majdi.ource--ode.workers.dev/dl/RDM-Setup-1.2.0.exe",
-    "size": 1995394,
-    "sha256": "8d5418932f0707df67280381cb43f93aa6f62bfa37299e011576b71b4f66ba7c",
+    "size": 2002527,
+    "sha256": "8b8341449b645ce8586d99a30ae0fc669bee5037ac5de4a0efc0f14d6a2df1c0",
     "notes": [
-      "One button starts or stops a whole queue",
-      "The icon by the clock shows the progress and a tick at the end",
-      "The browser extension has the colour you pick in RDM"
-    ]
+      "Updates are signed now",
+      "Safer downloads and video streams"
+    ],
+    "sig": "5yxzbCSPJ+mjX3bQ9698ChOHqg05woF9oqyCOWo5IEmQiHhj/bIAqchpe/IMII/BqENwMjCPl74rhfV+z5+4ww=="
   }
 }
